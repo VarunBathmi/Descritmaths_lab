@@ -2,6 +2,7 @@
 #include <math.h>
 #include <conio.h>
 #define EPSILON 0.0001
+#define dead
 
 double func(double x)
 {
